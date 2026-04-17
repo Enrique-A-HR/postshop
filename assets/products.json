@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "name": "Mouse Gamer Pro",
+    "category": "Periféricos",
+    "price": 59.99,
+    "rating": 4.8,
+    "inStock": true,
+    "imageUrl": "https://m.media-amazon.com/images/I/61AcT0ZuO3L._AC_SX466_.jpg"
+  },
+  {
+    "id": "2",
+    "name": "Teclado Mecánico",
+    "category": "Periféricos",
+    "price": 85.00,
+    "rating": 4.5,
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  },
+  {
+    "id": "3",
+    "name": "Monitor 24\" Full HD",
+    "category": "Periféricos",
+    "price": 185.00,
+    "rating": 4.6,
+    "inStock": false,
+    "imageUrl": "https://via.placeholder.com/150"
+  }
+]
